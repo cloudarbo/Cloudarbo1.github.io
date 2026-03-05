@@ -1,0 +1,41 @@
+body{
+font-family: Arial;
+background:#0f172a;
+color:white;
+padding:20px;
+}
+
+h1{
+color:#38bdf8;
+}
+
+h2{
+color:#22c55e;
+}
+
+.menu{
+background:#020617;
+height:100vh;
+padding:20px;
+}
+
+.menu a{
+display:block;
+color:white;
+text-decoration:none;
+padding:10px;
+margin:6px 0;
+background:#1e293b;
+border-radius:6px;
+transition:0.3s;
+}
+
+.menu a:hover{
+background:#38bdf8;
+color:black;
+}
+
+img{
+margin-top:15px;
+border-radius:10px;
+}
